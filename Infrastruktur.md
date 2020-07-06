@@ -18,7 +18,7 @@
 * DockerHub: https://hub.docker.com/u/woped
 
 # Deployment Server
-* Apache Webserver für ältere Versionen der Webservices (Port `8080`)
+* Webserver für ältere Versionen der Webservices (Port `8080`)
 * Docker für neue Versionen der Webservices (Port `8081` und `8082`). Diese Ports sind lediglich die Ports der Docker Container. Die internen Ports der Webservices können der jeweiligen `application.properties` entnommen werden.
 * Docker-Compose: `/usr/local/bin/woped-webservices`. Die Version des Docker Images für die beiden Webservices wird über die Datei `.env` im gleichen Ordner gesteuert. <br>
 Start der Container: `sudo docker-compose up -d` <br>
