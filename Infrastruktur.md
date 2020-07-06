@@ -5,6 +5,7 @@
 * `/nexus` wird auf den Nexus-Server umgeleitet
 * Pfad zur Konfiguration: `/etc/nginx/sites-available/default`
 * Konfiguration bearbeiten: `sudo vim /etc/nginx/sites-available/default`
+* Jenkins, Nexus und nginx werden nicht als Docker Container betrieben. Eine Umstellung in Zukunft ist jedoch sinnvoll.
 ## Jenkins
 * Pipeline für Client, Process2Text und Text2Process
 * Configuration as Code: Pipeline im Jenkinsfile jedes Projekts definiert
