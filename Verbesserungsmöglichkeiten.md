@@ -1,0 +1,1 @@
+- Ordnerstruktur Starter, Installer & IzPack anpassen: Ordnernamen sollen  zum Inhalt passen, keine Ordnernamen mit großem Anfangsbuchstaben
