@@ -20,7 +20,7 @@
 # Deployment Server
 * Webserver für ältere Versionen der Webservices (Port `8080`)
 * Docker für neue Versionen der Webservices (Port `8081` und `8082`). Diese Ports sind lediglich die Ports der Docker Container. Die internen Ports der Webservices können der jeweiligen `application.properties` entnommen werden.
-* Docker-Compose: `/usr/local/bin/woped-webservices`. Die Version des Docker Images für die beiden Webservices wird über die Datei `.env` im gleichen Ordner gesteuert. <br>
+* Docker-Compose: `/usr/local/bin/woped-webservice`. Die Version des Docker Images für die beiden Webservices wird über die Datei `.env` im gleichen Ordner gesteuert. <br>
 Start der Container: `sudo docker-compose up -d` <br>
 Beenden der Container: `sudo docker-compose down` <br>
 Log für einen Webservice anzeigen: `sudo docker logs p2t` oder `sudo docker logs p2t` <br>
