@@ -11,7 +11,7 @@
 * Labels had the wrong content (parts of the sentence that didn't belong)
 * Labels could contain special characters like "."
 
-###This has been resolved.
+### This has been resolved.
 
 ## Work on parallel splits:
 * BRANCH: ControlFlowStructures
