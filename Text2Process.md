@@ -6,7 +6,6 @@
 * To allow woped to use the new Stanford parser version without having to update the codebase in any major way, a python script was created, which creates a seperate server to compute the tree using the new Stanford parser version. The result is returned and the program resumes its work as usual.
 
 ## Labels
-### Main issue:
 * Label text crossed over into the next element
 * Labels had the wrong content (parts of the sentence that didn't belong)
 * Labels could contain special characters like "."
