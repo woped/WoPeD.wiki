@@ -3,7 +3,7 @@
 * update will be very time consuming --> the API changed in a major way --> T2P will possibly have to be reconstructed from the ground up again
 
 ## Python Script workaround:
-* To allow woped to use the new Stanford parser version without having to update the codebase in any major way, a python script was created, which creates a seperate server to compute the tree using the new Stanford parser version. The result is returned and the program resumes its work as usual.
+* To allow woped to use the new Stanford parser version without having to update the codebase in any major way, a python script was created, which creates a separate server to compute the tree using the new Stanford parser version. The result is returned and the program resumes its work as usual.
 
 ## Labels
 * Label text crossed over into the next element
