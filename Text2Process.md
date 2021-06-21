@@ -39,3 +39,5 @@
 ## Further required work:
 * looping workflows
 * update of the Stanford Parser version
+
+## Konzeptionen:
