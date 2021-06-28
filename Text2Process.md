@@ -33,7 +33,7 @@
 * you can now import all major file types except for .docx and .pptx files
 
 
-##Work on BPMN
+## Work on BPMN
 * It is now possible to create BPMN models on the webclient version of the T2P page
 
 ## Further required work
