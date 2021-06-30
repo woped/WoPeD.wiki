@@ -44,8 +44,8 @@ _Group: Harun Bajric, Noah Colby, Jannik Steck, Jonas Trautmann_
 * It is now possible to create BPMN models on the webclient version of the T2P page
 
 ## Epic: Conception
-* There is a conception for loops and parallel splits
-* Information: The conception is in german
+* There are conceptions for loops and parallel splits
+* Information: The conceptions are in german
 * The two Conceptions are here in the last comment: [conception](https://github.com/tfreytag/WoPeD/issues/115) 
 
 ## Further required work
