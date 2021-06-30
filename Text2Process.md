@@ -46,7 +46,7 @@ _Group: Harun Bajric, Noah Colby, Jannik Steck, Jonas Trautmann_
 ## Epic: Conception
 * There are conceptions for loops and parallel splits
 * Information: The conceptions are in german
-* The two Conceptions are here in the last comment: [conception](https://github.com/tfreytag/WoPeD/issues/115) 
+* The two Conceptions are in the last comment: [conception](https://github.com/tfreytag/WoPeD/issues/115) 
 
 ## Further required work
 * looping workflows
