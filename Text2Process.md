@@ -50,7 +50,7 @@ _Group: Harun Bajric, Noah Colby, Jannik Steck, Jonas Trautmann_
 
 ### Solution
 * Workaround for the formats docx and pptx --> Woped converts the files (docx, pptx) into a pdf file
-* After the file has been read correctly, the pdf file is deleted
+* After the file has been read correctly, the converted pdf file is deleted
 * You can now import the following file types for Mac and Windows: rtf, txt, doc, docx, ppt, pptx, pdf
 
 ## Epic: Work on BPMN
