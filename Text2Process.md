@@ -31,6 +31,9 @@ _Group: Harun Bajric, Noah Colby, Jannik Steck, Jonas Trautmann_
 ### Work on loops
 * Large issues on the work of parallel workflows --> loops were deprioritized to create capacity for work on the parallel workflows
 
+### Two transitions in one path
+*
+
 ## Epic: Labels
 * Label text crossed over into the next element
 * Labels had the wrong content (parts of the sentence that didn't belong)
