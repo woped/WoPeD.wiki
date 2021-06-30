@@ -38,7 +38,7 @@ _Group: Harun Bajric, Noah Colby, Jannik Steck, Jonas Trautmann_
 
 ## Epic: Different kinds of imports
 * BRANCH: FileExtensions
-* you can now import the following file types: rtf, txt, doc, docx, ppt, pptx, pdf
+* you can now import the following file types for Mac and Windows: rtf, txt, doc, docx, ppt, pptx, pdf
 
 ## Epic: Work on BPMN
 * It is now possible to create BPMN models on the webclient version of the T2P page
