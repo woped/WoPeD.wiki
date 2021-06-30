@@ -38,7 +38,20 @@ _Group: Harun Bajric, Noah Colby, Jannik Steck, Jonas Trautmann_
 
 ## Epic: Different kinds of imports
 * BRANCH: FileExtensions
-* you can now import the following file types for Mac and Windows: rtf, txt, doc, docx, ppt, pptx, pdf
+
+### Idea
+* Extend the file formats of the input text
+* In the first step only pdf
+* Use of TikaParser --> Parser detects automatically the format 
+* TikaParser: [Link to TikaParser](https://tika.apache.org)
+
+### Problem
+* The parser couldn't find docx and pptx
+
+### Solution
+* Workaround for the formats docx and pptx --> Woped converts the files (docx, pptx) into a pdf file
+* After the file has been read correctly, the pdf file is deleted
+* You can now import the following file types for Mac and Windows: rtf, txt, doc, docx, ppt, pptx, pdf
 
 ## Epic: Work on BPMN
 * It is now possible to create BPMN models on the webclient version of the T2P page
