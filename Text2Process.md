@@ -1,19 +1,23 @@
+_Scrum Master: Jonas Trautmann_
 _Group: Harun Bajric, Noah Colby, Jannik Steck, Jonas Trautmann_
+_Period: 10.05.2021 - 12.07.2021
+_Sprints: 4 sprints á 2 weeks (Last week for documentation and code ) 
+_Methodologies and frameworks_: Scrum
 
-## Epic: Work on parallel splits
+## Epic: Work on parallel splits (Sprint 1,2 / Member
 * BRANCH: ControlFlowStructures
 
 ### Original problem:
-* parallel workflows were not being recognized or being interpreted incorrectly.
+* Parallel workflows were not being recognized or being interpreted incorrectly.
 
 ### Main issues:
-* old Stanford parser
-* parallel workflows rely heavily on context -->structure of code does not support this
-* some marker words for parallel workflows were not being recognized or were treated differently than others or were not specified
+* Old Stanford parser
+* Parallel workflows rely heavily on context -->structure of code does not support this
+* Some marker words for parallel workflows were not being recognized or were treated differently than others or were not specified
 
-### Informations about Stanford Parser version
-* current build is from 2010 --> complex sentences with parallel workflows or loops are not handled correctly
-* update will be very time consuming --> the API changed in a major way --> T2P will possibly have to be reconstructed from the ground up again
+### Informations about Stanford Parser version:
+* Current build is from 2010 --> complex sentences with parallel workflows or loops are not handled correctly
+* Update will be very time consuming --> the API changed in a major way --> T2P will possibly have to be reconstructed from the ground up again
 
 ### Findings:
 * syntax tree returned by the Stanford parser incorrect --> update version
@@ -23,16 +27,20 @@ _Group: Harun Bajric, Noah Colby, Jannik Steck, Jonas Trautmann_
 ### Idea:
 * Workaround with python-service
 
-### Python Service workaround
+### Python Service workaround:
 * To allow woped to use the new Stanford parser version without having to update the codebase in any major way, a python script was created, which creates a separate server to compute the tree using the new Stanford parser version. The result is returned and the program resumes its work as usual.
 * Input for Service: String
 * Output from Service: String
 
-### Work on loops
+### Work on loops:
 * Large issues on the work of parallel workflows --> loops were deprioritized to create capacity for work on the parallel workflows
+* Generalized approach in Epic: Conception
 
 ### Two transitions in one path
-*
+* Two transitions are shown in one path
+* Example Sentence: _The process is registered. The history is checked then the funds are generated while the authorization is tested. The process is completed_
+* Generalized approach in Epic: Conception
+* 
 
 ## Epic: Labels
 * Label text crossed over into the next element
@@ -45,7 +53,7 @@ _Group: Harun Bajric, Noah Colby, Jannik Steck, Jonas Trautmann_
 ### Idea
 * Extend the file formats of the input text
 * In the first step only pdf
-* Use of TikaParser --> Parser detects automatically the format 
+* Use of TikaParser --> Parser detects automatically the format --> you only need one method 
 * TikaParser: [Link to TikaParser](https://tika.apache.org)
 
 ### Problem
@@ -69,5 +77,7 @@ _Group: Harun Bajric, Noah Colby, Jannik Steck, Jonas Trautmann_
 * Code-Refactoring
 
 ## Further required work
-* looping workflows
-* update of the Stanford Parser version
+* Implement concepts (Epic: Conception)
+* Update of the Stanford Parser version
+* Bpmn
+* Continue improve Parallelism
