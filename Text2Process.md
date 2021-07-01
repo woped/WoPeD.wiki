@@ -1,4 +1,4 @@
-## Facts:
+**## Facts:**
 _Scrum Master: Jonas Trautmann_
 
 _Group: Harun Bajric, Noah Colby, Jannik Steck, Jonas Trautmann_ 
@@ -9,7 +9,7 @@ _Period: 10.05.2021 - 12.07.2021_
 
 _Sprints: 4 sprints á 2 weeks (Last week for documentation and finishing code)_ 
 
-## Epic: Work on parallel splits 
+**## Epic: Work on parallel splits **
 _(Sprint 1,2 / Members: Harun Bajric, Noah Colby, Jannik Steck, Jonas Trautmann)_
 * BRANCH: ControlFlowStructures
 
@@ -47,13 +47,13 @@ _(Sprint 1,2 / Members: Harun Bajric, Noah Colby, Jannik Steck, Jonas Trautmann)
 * Example Sentence: _The process is registered. The history is checked then the funds are generated while the authorization is tested. The process is completed_
 * Generalized approach and more Information in Epic: Conception
 
-## Epic: Labels 
+**## Epic: Labels **
 _(Sprint 2 / Members: Harun Bajric, Jonas Trautmann)_
 * Label text crossed over into the next element
 * Labels had the wrong content (parts of the sentence that didn't belong)
 * Labels could contain special characters like "."
 
-## Epic: Different kinds of imports 
+**## Epic: Different kinds of imports **
 _(Sprint 3 / Members: Noah Colby, Jannik Steck)_
 * BRANCH: FileExtensions
 
@@ -71,17 +71,21 @@ _(Sprint 3 / Members: Noah Colby, Jannik Steck)_
 * After the file has been read correctly, the converted pdf file is deleted
 * You can now import the following file types for Mac and Windows: rtf, txt, doc, docx, ppt, pptx, pdf
 
-## Epic: Work on BPMN 
+**## Epic: Work on BPMN **
 _(Sprint 3 / Members: Jonas Trautmann)_
-* It is now possible to create BPMN models on the webclient version of the T2P page
+Initial situation: T2P provides the ability to create process model in angular.js based frontend. At the beginning of this project this was only possible for the creation of petri nets. Target state was to provide another common notation (BPMN).
 
-## Epic: Conception 
+*To accomplish this, radio buttons have been added to the frontend to choose between PNML and BPMN. Depending on this choice, the process model is displayed in the canvas either as pnml or bpmn and the respective other model is hidden using ngif. This is done in the class index.html. The different representation is achieved by extending the Petrinet.js class with another component called BPMN. This component interpreted the created process model in the symbols typical for BPMN notation. To add more symbols they have to be extended in the bower_components (class vis.js). For example _(https://www.bitdegree.org/learn/best-code-editor/html-canvas-tag-example-2)_ can be used to create these forms. In addition, another button has been added that allows to download the respective processes as a TXT file in the form of an XML file. Via the radioService.js is determined which XML file should be downloaded.
+
+Translated with www.DeepL.com/Translator (free version)
+
+**## Epic: Conception **
 _(Sprint 4 / Members: Jannik Steck)_
 * There are conceptions for loops and parallel splits
 * Information: The conceptions are in german
 * The two Conceptions are in the last comment: [conception](https://github.com/tfreytag/WoPeD/issues/115)
 
-## Epic: Secondary task 
+**## Epic: Secondary task **
 _(Sprint 4 / Members: Jannik Steck, Jonas Trautmann)_
 * Wrong error message by header "URL-Fehler" --> wrong mapping by message --> change mapping
 * Code-Refactoring
