@@ -1,4 +1,4 @@
-**## Facts:**
+**(## Facts:)**
 _Scrum Master: Jonas Trautmann_
 
 _Group: Harun Bajric, Noah Colby, Jannik Steck, Jonas Trautmann_ 
