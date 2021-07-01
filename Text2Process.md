@@ -3,11 +3,11 @@ _Scrum Master: Jonas Trautmann_
 
 _Group: Harun Bajric, Noah Colby, Jannik Steck, Jonas Trautmann_ 
 
+_Methodologies and frameworks: Scrum_ 
+
 _Period: 10.05.2021 - 12.07.2021_ 
 
 _Sprints: 4 sprints á 2 weeks (Last week for documentation and finishing code)_ 
-
-_Methodologies and frameworks: Scrum_  
 
 ## Epic: Work on parallel splits 
 _(Sprint 1,2 / Members: Harun Bajric, Noah Colby, Jannik Steck, Jonas Trautmann)_
