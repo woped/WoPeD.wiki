@@ -77,8 +77,6 @@ Initial situation: T2P provides the ability to create process model in angular.j
 
 To accomplish this, radio buttons have been added to the frontend to choose between PNML and BPMN. Depending on this choice, the process model is displayed in the canvas either as pnml or bpmn and the respective other model is hidden using ngif. This is done in the class index.html. The different representation is achieved by extending the Petrinet.js class with another component called BPMN. This component interpreted the created process model in the symbols typical for BPMN notation. To add more symbols they have to be extended in the bower_components (class vis.js). For example _(https://www.bitdegree.org/learn/best-code-editor/html-canvas-tag-example-2)_ can be used to create these forms. In addition, another button has been added that allows to download the respective processes as a TXT file in the form of an XML file. Via the radioService.js is determined which XML file should be downloaded.
 
-Translated with www.DeepL.com/Translator (free version)
-
 ## Epic: Conception
 _(Sprint 4 / Members: Jannik Steck)_
 * There are conceptions for loops and parallel splits
