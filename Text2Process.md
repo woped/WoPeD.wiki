@@ -88,7 +88,8 @@ _(Sprint 4 / Members: Jannik Steck)_
 
 ## Epic: Secondary task 
 _(Sprint 4 / Members: Jannik Steck, Jonas Trautmann)_
-* Wrong error message by header "URL-Fehler" --> wrong mapping by message --> change mapping
+* Wrong error message by header "URL-Fehler" --> In the class T2PUI.java in the main woped project the wrong error message was mapped to a 500 error. this was replaced with the correct message T2PUI.500Error.Text. Furthermore, the text for the T2PUI.GeneralError.Text in Messages.properties and Messages_en.properties was made more meaningful.
+
 * Code-Refactoring
 
 ## Further required work
