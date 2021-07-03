@@ -52,7 +52,7 @@ _(Sprint 1,2 / Members: Harun Bajric, Noah Colby, Jannik Steck, Jonas Trautmann)
 
 ## Epic: Labels
 _(Sprint 2 / Members: Harun Bajric, Jonas Trautmann)_
-When using WoPeD, it has been noticed that punctuation marks are occasionally included in the process models created and that too much information is also provided in places. The aim is to correct this situation. 
+* When using WoPeD, it has been noticed that punctuation marks are occasionally included in the process models created and that too much information is also provided in places. The aim is to correct this situation. 
 
 In order to fix this condition, it was initially tried to identify the cause when too much information was written into the label. Here it could be determined that there is a connection with the control flow structures. If the parallelism is misinterpreted, labels contain words that are used to represent parallelism. With the improvement of the interpretation of parallelism, this problem has not arisen any further. 
 
