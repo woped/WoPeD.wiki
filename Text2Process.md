@@ -1,13 +1,16 @@
-## Facts:
+## General Information: Group organization
+
+In this project, the SCRUM approch model was used. The sprint length was set at two weeks. At the end of each sprint, a short sprint review was held to discuss what went well in the last sprint, what went badly and which tasks were still open and how to proceed further. Afterwards, in a short Sprint Planning, it was discussed which Epics should be dealt with in the following Sprint and which resources (developers) should be used for this Epic.
+
+In the period of the project the following roles were assigned:
+
 _Scrum Master: Jonas Trautmann_
 
 _Group: Harun Bajric, Noah Colby, Jannik Steck, Jonas Trautmann_ 
 
-_Methodologies and frameworks: Scrum_ 
-
 _Period: 10.05.2021 - 12.07.2021_ 
 
-_Sprints: 4 sprints á 2 weeks (Last week for documentation and finishing code)_ 
+The last week of the project was used to prepare the documentation
 
 ## Epic: Work on parallel splits
 _(Sprint 1,2 / Members: Harun Bajric, Noah Colby, Jannik Steck, Jonas Trautmann)_
