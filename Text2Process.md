@@ -49,9 +49,8 @@ _(Sprint 1,2 / Members: Harun Bajric, Noah Colby, Jannik Steck, Jonas Trautmann)
 
 ## Epic: Labels
 _(Sprint 2 / Members: Harun Bajric, Jonas Trautmann)_
-* Label text crossed over into the next element
-* Labels had the wrong content (parts of the sentence that didn't belong)
-* Labels could contain special characters like "."
+When using WoPeD, it has been noticed that punctuation marks are occasionally included in the process models created and that too much information is also provided in places. The aim is to correct this situation. In order to fix this condition, it was initially tried to identify the cause when too much information was written into the label. Here it could be determined that there is a connection with the control flow structures. If the parallelism is misinterpreted, labels contain words that are used to represent parallelism. With the improvement of the interpretation of parallelism, this problem has not arisen any further. In order to identify why labels protrude into other labels, the location responsible for the size of the labels was identified. This is done in the NameModul.java class of the main project. Here it was recognizable that the size of the labels was determined via autosize. This ensures that labels with a lot of text protrude into others. The labels were then set to a fixed size and centered. To avoid that the texts are cut off unattractively, after a certain number of chars, the rest is cut off with a ... abbreviation. The whole text of the label can still be viewed by double-clicking on the respective label. The last problem, that punctuation marks are taken over arbitrarily, could not be reproduced and was not considered further after consultation with the supervisor. 
+
 
 ## Epic: Different kinds of imports
 _(Sprint 3 / Members: Noah Colby, Jannik Steck)_
