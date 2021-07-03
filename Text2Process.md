@@ -37,7 +37,8 @@ _(Sprint 1,2 / Members: Harun Bajric, Noah Colby, Jannik Steck, Jonas Trautmann)
 * Workaround with python-service
 
 ### Python Service workaround:
-* To allow woped to use the new Stanford parser version without having to update the codebase in any major way, a python script was created, which creates a separate server to compute the tree using the new Stanford parser version. The result is returned and the program resumes its work as usual.
+* To allow woped to use the new Stanford parser version without having to update the codebase in any major way, a python script was created, which creates a separate server to compute the tree using the new Stanford parser version. For each sentence, the service is called via a POST-command and a Tree (Stanford CoreNLP API) is returned. After that, the program resumes its work as usual.
+
 * Input for Service: String
 * Output from Service: String
 
