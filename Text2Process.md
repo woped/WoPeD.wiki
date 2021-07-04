@@ -73,7 +73,7 @@ _(Sprint 3 / Members: Noah Colby, Jannik Steck)_
 * Use of TikaParser --> Parser detects automatically the format --> you only need one method 
 * TikaParser: [Link to TikaParser](https://tika.apache.org)
 * Use of Aspose to translate docx and pptx to PDF because Tika is not compatible with either
-* [Link to Aspose] (https://www.aspose.com/)
+* Aspose: [Link to Aspose](https://www.aspose.com/)
 
 ### Problem
 * The parser couldn't find docx and pptx
