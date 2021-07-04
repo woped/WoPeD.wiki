@@ -41,7 +41,7 @@ _(Sprint 1,2 / Members: Harun Bajric, Noah Colby, Jannik Steck, Jonas Trautmann)
 
 * Input for Service: String
 * Output from Service: String
-
+* THE CoreNLP version can be updated via the dockerfile
 ### Work on loops:
 * Large issues on the work of parallel workflows --> loops were deprioritized to create capacity for work on the parallel workflows
 * Generalized approach in Epic: Conception
