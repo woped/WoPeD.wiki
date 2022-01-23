@@ -20,5 +20,5 @@ https://sourceforge.net/projects/woped/
 * https://woped.dhbw-karlsruhe.de/t2p-stanford/
  
 ### Discord
-https://discord.gg/2CjvuvGR
+https://discord.gg/BFm6WkaJYY
 
